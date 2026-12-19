@@ -6,6 +6,6 @@ Each app has its own folder, signing key and install instructions. Add only the 
 
 | App | Repository | Status |
 | --- | --- | --- |
-| KeymaHub Companion | `https://packages.dean-lab.com/keymahub-companion` (APT) | Coming soon. Until then, use the [release downloads](https://github.com/dean-laboratory/keymahub-companion-releases/releases/latest). |
+| KeymaHub Companion | `https://packages.dean-lab.com/keymahub-companion` (APT) | Available. [Install instructions](https://github.com/dean-laboratory/keymahub-companion-releases#ubuntu-debian-linux-mint-pop_os) |
 
-The `gh-pages` branch holds the published files. Each app's release workflow updates its own folder there.
+The `gh-pages` branch holds the published files and the `CNAME` file for the custom domain. Each app's release workflow updates its own folder there.
