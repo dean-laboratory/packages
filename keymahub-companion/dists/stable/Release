@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 24 Dec 2026 12:52:37 +0000
+Description: KeymaHub Companion
+Label: KeymaHub Companion
+Origin: dean-lab
+Suite: stable
+MD5Sum:
+ 7538202acb028137962f7367b7f0f3aa             3768 main/binary-amd64/Packages
+ 04b379e40f5805cbd289da767841443b             1162 main/binary-amd64/Packages.gz
+SHA1:
+ 663f9c8974ed59a7177110c0fb4894eea604dc1a             3768 main/binary-amd64/Packages
+ 3fa3ebf35198b5981940d1be92606e00f792ea25             1162 main/binary-amd64/Packages.gz
+SHA256:
+ b81e5b3aef3d4a42ebf3891da9ab2ae50cddc94045421f06ae3ee967d5f3f8f6             3768 main/binary-amd64/Packages
+ f93bd39a8cc8192da8a529bea8fa3f23b20f33bb9458beeb5253bea83cc8c4b3             1162 main/binary-amd64/Packages.gz
+SHA512:
+ f50aebea17281c139e97acbb716b27fec78e2a12a8ba4d6e5c23e408c7849e724570db46d62cab2e0c309fbc2d2536be71c59c33e9fa0b7b19d3dbc9b4901114             3768 main/binary-amd64/Packages
+ b8129e4d9e45496499290352981cd6899be575e443f6c1f693882208bfd0bb55c0a2b031361f1199b0ad22fca5ef5e63ca4530036541261d632318390c532916             1162 main/binary-amd64/Packages.gz
